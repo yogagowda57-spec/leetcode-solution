@@ -1,0 +1,59 @@
+# leetcode-solution
+# 🚀 LeetCode Solutions
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Problems-Solved-blue?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge">
+  <img src="https://img.shields.io/badge/SQL-MySQL-orange?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge">
+</p>
+
+---
+
+## 👨‍💻 About
+
+This repository contains my solutions to LeetCode problems.
+
+### Languages
+
+- Python
+- MySQL
+
+---
+
+## 📈 Progress
+
+| Difficulty | Solved |
+|------------|--------|
+| 🟢 Easy | 0 |
+| 🟡 Medium | 0 |
+| 🔴 Hard | 0 |
+
+---
+
+## 📂 Categories
+
+- Arrays
+- Strings
+- Hash Maps
+- Two Pointers
+- Linked List
+- Binary Search
+- Trees
+- Dynamic Programming
+- SQL
+- Graphs
+
+---
+
+## ⭐ Goal
+
+- Solve one problem every day.
+- Improve Data Structures & Algorithms.
+- Prepare for Software Engineering interviews.
+
+---
+
+## 📬 Connect
+
+GitHub: https://github.com/YOUR_USERNAME
