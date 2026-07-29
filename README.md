@@ -17,8 +17,8 @@ This repository contains my solutions to LeetCode problems.
 ### Languages
 
 - Python
-- MySQL
-
+- MySQl
+-js
 ---
 
 ## 📈 Progress
