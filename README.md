@@ -25,7 +25,7 @@ This repository contains my solutions to LeetCode problems.
 
 | Difficulty | Solved |
 |------------|--------|
-| 🟢 Easy | 0 |
+| 🟢 Easy | 01|
 | 🟡 Medium | 0 |
 | 🔴 Hard | 0 |
 
