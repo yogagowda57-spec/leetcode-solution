@@ -63,5 +63,6 @@ GitHub: https://github.com/YOUR_USERNAME
 ## Database
 |  |
 | ------- |
+| [0584-find-customer-referee](https://github.com/yogagowda57-spec/leetcode-solution/tree/master/0584-find-customer-referee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/yogagowda57-spec/leetcode-solution/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
